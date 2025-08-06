@@ -1,0 +1,21 @@
+folder -> github repo
+folder -> git init -> github repo
+
+
+git init -> to initialize a folder as github repo
+git remote add origin https://github.com/AfsanIdrisi/Amazon.git -> this will connect with online repo 
+git branch -M main
+
+
+
+
+git add .
+
+
+
+
+
+
+main - website -> amazon.com
+dev - website changes that are not tested
+3-4 file new 
