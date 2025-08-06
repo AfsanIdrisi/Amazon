@@ -10,7 +10,8 @@ git branch -M main
 
 
 git add .
-
+git commit -m "fix: bug of productpage, created:orderdashboard"
+git push origin main
 
 
 
